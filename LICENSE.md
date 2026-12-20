@@ -1,27 +1,29 @@
 # XMD End-User Licence Agreement
 
-> **DRAFT — NOT YET REVIEWED BY A LAWYER.** This text states the intended
-> terms in plain language. It must be reviewed and adapted by qualified counsel
-> (governing law, consumer-law carve-outs, liability caps, tax and export
-> wording) before it is relied on. Items marked **[TBD]** need a decision.
+Version 1.0, 29 December 2026. Copyright © 2026 Matteo Garzelli. All rights
+reserved.
 
-Version 0.1 (draft), 2026. Copyright © 2026 XMD. All rights reserved.
+The Software is licensed by Matteo Garzelli, Livorno, Italy ("we", "us"),
+contact factor.gpus@gmail.com. XMD (XLab Manufacturing Design) is the product
+name.
 
 XMD ("the Software") is the XMD desktop application, the `xmd-cli` engine, the
-`xmd` Python package, and their updates. It is licensed, not sold. By installing
+`xmd` Python package (installed with `pip install xlab-xmd`), and their updates. It is licensed, not sold. By installing
 or using it you agree to this Agreement. If you do not agree, do not install or
 use it.
 
 ## 1. Which licence you have
 
-There are three ways to use XMD. Every feature is available in all three; they
-differ only in who may use it and for what.
+XMD is free for personal use (section 1.1). Commercial licences (Startup and
+Enterprise) are coming soon and are not sold yet (sections 1.2 and 1.3). Every
+feature is available under every licence; they differ only in who may use the
+Software and for what.
 
 | | Who | Cost | Licence key |
 |---|---|---|---|
-| **Personal** | An individual, for non-commercial purposes | Free | None |
-| **Startup** | A company admitted to the XMD Startup Programme | Free during the programme, then a lifetime discount | Signed licence file |
-| **Enterprise** | Any other company or organisation | Annual fee based on revenue | Signed licence file |
+| **Personal** | An individual, for non-commercial purposes; students and teaching staff (1.1) | Free | None |
+| **Startup** | A company admitted to the XMD Startup Programme | Coming soon | Signed licence file |
+| **Enterprise** | Any other company or organisation | Coming soon | Signed licence file |
 
 ### 1.1 Personal use
 
@@ -32,15 +34,18 @@ personal research, and building things for yourself.
 Personal use does **not** include use on behalf of, or for the benefit of, a
 company or other organisation, or work you are paid for (including freelance
 and consulting work), or designing products that are sold. Those need a
-Startup or Enterprise licence.
+commercial licence (sections 1.2 and 1.3).
 
-**[TBD]** Whether students and staff of accredited schools and universities may
-use the Software under the personal terms for teaching and non-commercial
-academic research. (Suggested: yes.)
+**Education.** Students and staff of schools and universities may also use the
+Software under these personal terms for teaching, coursework and
+non-commercial academic research.
 
 ### 1.2 Enterprise use
 
-An organisation may use the Software commercially under an Enterprise licence.
+**Enterprise licences are not sold yet.** If you want to use the Software
+commercially before they are, write to factor.gpus@gmail.com; any such use
+needs a written agreement with us. When Enterprise licences are available, an
+organisation may use the Software commercially under one.
 The fee is set by the organisation's annual revenue in the band agreed when the
 licence is bought, and the licence states:
 
@@ -55,14 +60,15 @@ for a written confirmation of the number of users.
 
 ### 1.3 Startup Programme
 
-A company admitted to the XMD Startup Programme receives a Startup licence that
+**The Startup Programme is not open yet (coming soon).** To be told when it
+opens, write to factor.gpus@gmail.com. When it opens, a company admitted to the XMD Startup Programme receives a Startup licence that
 allows commercial use free of charge until the **programme end date** stated in
 the licence. After that date the company may buy an Enterprise licence at the
 lifetime discount offered on admission, and receives the credits on Factor (the
 GPU rental service operated by the same owner) that the programme offers. The
 eligibility criteria, the length of the programme, the discount and the credits
-are set out in the programme's admission terms **[TBD: link]**, which form part
-of this Agreement for programme members.
+will be set out in the programme's admission terms, published when the
+programme opens, which will form part of this Agreement for programme members.
 
 ### 1.4 Licence files
 
@@ -102,12 +108,23 @@ you may not:
 
 ## 4. Updates and data
 
-- The Software checks for updates by downloading a public file from our release
-  site. It sends no personal data and no information about your work.
+- **Update checks.** At most once a day, and whenever you ask, the Software
+  asks labs.getfactor.dev whether a newer version exists. The request contains
+  only the platform, the processor type and the installed XMD version. We count
+  these checks per version, platform and country (taken from the request's
+  network location and not stored with it); we do not store your IP address and
+  set no cookies. You can turn the automatic check off in the app (**XMD →
+  License… → Check automatically**) or, for the Python package and `xmd-cli`,
+  with the environment variable `XMD_NO_UPDATE_CHECK=1`. Details are in the
+  privacy policy at https://labs.getfactor.dev/legal/privacy.
+- **Your work stays on your computer.** The Software sends nothing about your
+  models, projects, files or results, unless you choose to use an online
+  service (for example running a job on Factor), which has its own terms.
 - Licence files are verified on your own computer. The Software does not
   contact any server to check a licence.
-- **[TBD]** Any future telemetry or crash reporting will be opt-in and
-  described here before it is enabled.
+- The Software contains no telemetry, analytics or crash reporting. If any is
+  ever added, it will be off unless you turn it on, and it will be described
+  here and in the privacy policy before it is released.
 
 ## 5. Third-party software
 
@@ -140,8 +157,8 @@ the Software's output.
 TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER
 BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR
 LOSS OF PROFITS, DATA OR BUSINESS, ARISING FROM OR RELATED TO THE SOFTWARE.
-FOR PERSONAL USE, TOTAL LIABILITY IS LIMITED TO EUR 50 **[TBD]**; FOR A PAID
-LICENCE, TO THE FEES PAID IN THE 12 MONTHS BEFORE THE CLAIM **[TBD]**. Nothing
+FOR PERSONAL USE, TOTAL LIABILITY IS LIMITED TO EUR 50. FOR COMMERCIAL USE,
+LIABILITY IS AS SET OUT IN THE WRITTEN AGREEMENT FOR THAT USE. Nothing
 in this Agreement limits liability that cannot be limited by law, or the
 statutory rights of consumers.
 
@@ -152,8 +169,13 @@ Software and to your use of it.
 
 ## 10. General
 
-- Governing law and courts: **[TBD]**.
-- A signed agreement between XMD and an organisation (for example an Enterprise
+- **Governing law and courts.** This Agreement is governed by Italian law. The
+  courts of Livorno, Italy, have jurisdiction. If you are a consumer, you keep
+  the protection of the mandatory laws of the country where you live, and you
+  may also bring proceedings in the courts there.
+- A signed agreement between us and an organisation (for example an Enterprise
   order form) takes precedence over this Agreement where they conflict.
+- We may change this Agreement for future versions of the Software; the
+  version that came with your copy applies to it.
 - If a provision is unenforceable, the rest of the Agreement remains in effect.
-- Contact: **[TBD: licensing e-mail address]**.
+- Contact: factor.gpus@gmail.com (Matteo Garzelli, Livorno, Italy).
